@@ -49,6 +49,3 @@ Swasthya 360 aims to transform healthcare delivery by shifting focus from reacti
 Kanika Rajput
 B.Tech CSE Student
 Passionate about Web Development & Healthcare Technology
-
-
-ChatGPT can make mistakes. Check im
